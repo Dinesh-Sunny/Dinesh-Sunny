@@ -78,7 +78,6 @@ Also on GitHub: **[Agent starter](https://github.com/Dinesh-Sunny/nextjs-agent-s
 <!--START_SECTION:activity-->
 1. Pushed to [excalidraw-system-design-kit](https://github.com/Dinesh-Sunny/excalidraw-system-design-kit) <sub>28 Nov 2026</sub>
 2. Pushed to [beacon](https://github.com/Dinesh-Sunny/beacon) <sub>05 Nov 2026</sub>
-3. Starred [Dinesh-Sunny/beacon](https://github.com/Dinesh-Sunny/beacon) <sub>05 Nov 2026</sub>
 <!--END_SECTION:activity-->
 
 <sub>Updated automatically every few hours.</sub>
