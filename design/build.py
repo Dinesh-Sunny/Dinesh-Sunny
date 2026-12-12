@@ -216,6 +216,9 @@ def stack(theme):
 
 
 PROJECTS = [
+    ("agentseal", "VERIFIABLE AGENTS · COMPUTEWORKS 2026", [("Agent", "serif"), ("Seal", "serif-i")], "dusk",
+     "The seal that protects AI agents that touch money. Public rules decide every refund, a key sealed in AMD SEV-SNP signs it, and Solana keeps the record.",
+     "Next.js · Claude · Solana · AMD SEV-SNP"),
     ("excalidraw-system-design-kit", "OPEN SOURCE · EXCALIDRAW LIBRARY", [("System design ", "serif"), ("kit", "serif-i")], "slate",
      "292 Excalidraw building blocks for system design and agentic AI. Type a name, press Enter, and a labelled block or a full design lands on the board.",
      "Excalidraw · JavaScript · Playwright"),

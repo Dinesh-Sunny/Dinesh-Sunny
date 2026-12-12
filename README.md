@@ -30,11 +30,14 @@ My favourite part of the job is the bit before the code. I sit with the people w
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-dark.svg" /><img src="./assets/section-03-light.svg" alt="Things I have shipped" width="100%" /></picture>
 
 <p>
+  <a href="https://github.com/Dinesh-Sunny/agentseal"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-agentseal-dark.svg" /><img src="./assets/project-agentseal-light.svg" alt="AgentSeal - the seal that protects AI agents that touch money: public rules, AMD SEV-SNP sealed signer, Solana records" width="49%" /></picture></a>
   <a href="https://github.com/Dinesh-Sunny/excalidraw-system-design-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-excalidraw-system-design-kit-dark.svg" /><img src="./assets/project-excalidraw-system-design-kit-light.svg" alt="System design kit - 292 searchable Excalidraw blocks for system design and agentic AI" width="49%" /></picture></a>
-  <a href="https://github.com/Dinesh-Sunny/sixthsense"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-sixthsense-dark.svg" /><img src="./assets/project-sixthsense-light.svg" alt="SixthSense - video agent for London bus safety" width="49%" /></picture></a>
 </p>
 <p>
+  <a href="https://github.com/Dinesh-Sunny/sixthsense"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-sixthsense-dark.svg" /><img src="./assets/project-sixthsense-light.svg" alt="SixthSense - video agent for London bus safety" width="49%" /></picture></a>
   <a href="https://github.com/Dinesh-Sunny/jev-tokensaver"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-jev-tokensaver-dark.svg" /><img src="./assets/project-jev-tokensaver-light.svg" alt="Jev token saver - cuts AI coding agent token use" width="49%" /></picture></a>
+</p>
+<p>
   <a href="https://github.com/Dinesh-Sunny/superteams"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-superteams-dark.svg" /><img src="./assets/project-superteams-light.svg" alt="Superteams - agent workspace for small agencies" width="49%" /></picture></a>
 </p>
 
@@ -83,6 +86,7 @@ Also on GitHub: **[Agent starter](https://github.com/Dinesh-Sunny/nextjs-agent-s
 
 **Right now**
 
+- Shipped **[AgentSeal](https://github.com/Dinesh-Sunny/agentseal)** at ComputeWorks (Track 3, Verifiable AI Agents): Claude shop agents whose refunds are decided by public rules, signed by a key sealed in AMD SEV-SNP and recorded on Solana devnet - [3-minute demo](https://www.loom.com/share/c552c2d260ea412c8d58d48ce61bc37b)
 - Maintaining the **[System Design & AI Architecture Kit](https://github.com/Dinesh-Sunny/excalidraw-system-design-kit)** - an open Excalidraw library for system design interviews and agent architectures
 - Building **agentic dev workflows** - teams of AI agents that plan, code, review and ship
 - Exploring **video agents**, **voice AI agents at scale** and **AI filmmaking pipelines**
