@@ -79,7 +79,8 @@ Also on GitHub: **[Agent starter](https://github.com/Dinesh-Sunny/nextjs-agent-s
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-07-dark.svg" /><img src="./assets/section-07-light.svg" alt="What I'm working on" width="100%" /></picture>
 
 <!--START_SECTION:activity-->
-1. Pushed to [excalidraw-system-design-kit](https://github.com/Dinesh-Sunny/excalidraw-system-design-kit) <sub>28 Nov 2026</sub>
+1. Pushed to [agentseal](https://github.com/Dinesh-Sunny/agentseal) <sub>12 Dec 2026</sub>
+2. Pushed to [excalidraw-system-design-kit](https://github.com/Dinesh-Sunny/excalidraw-system-design-kit) <sub>28 Nov 2026</sub>
 <!--END_SECTION:activity-->
 
 <sub>Updated automatically every few hours.</sub>
